@@ -5,6 +5,7 @@ stage=$(mktemp -d "$TMPDIR/DisplayVolume.XXXXXXXX")
 app="$stage/显示器音量.app"
 mkdir -p "$app/Contents/MacOS" "$app/Contents/Resources"
 cp -X Info.plist "$app/Contents/"
+cp -X Resources/Volume.icns "$app/Contents/Resources/"
 cp -X LICENSE "$app/Contents/Resources/"
 swiftc -swift-version 5 Sources/Core.swift tests/main.swift -o "$stage/core-tests"
 "$stage/core-tests"

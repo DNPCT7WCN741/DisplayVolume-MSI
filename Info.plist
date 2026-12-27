@@ -6,6 +6,8 @@
 	<string>显示器音量</string>
 	<key>CFBundleExecutable</key>
 	<string>DisplayVolume</string>
+	<key>CFBundleIconFile</key>
+	<string>Volume.icns</string>
 	<key>CFBundleIdentifier</key>
 	<string>local.msi.displayvolume</string>
 	<key>CFBundleName</key>

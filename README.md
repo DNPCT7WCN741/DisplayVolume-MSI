@@ -4,7 +4,15 @@
 
 这是 [David Leora 的 Display Volume](https://github.com/davidleora/display-volume) 的中文改版，仅在默认音频输出名为 `MAG 274U E16M` 且设备没有可调音量时启用。切换到其他输出后，应用会停止处理声音并放行音量键。其他型号可以试用[原版](https://github.com/davidleora/display-volume)。
 
-## 构建和安装
+## 下载安装
+
+**[下载 v1.0.0 DMG](https://github.com/DNPCT7WCN741/DisplayVolume-MSI/releases/download/v1.0.0/DisplayVolume-MSI-1.0.0-arm64.dmg)** · [查看版本说明与 SHA-256](https://github.com/DNPCT7WCN741/DisplayVolume-MSI/releases/tag/v1.0.0)
+
+适用于 Apple 芯片 Mac、macOS 15 及以上版本和 MSI MAG 274U E16M。打开 DMG，将「显示器音量」拖到「应用程序」，推出镜像，再从「应用程序」启动。
+
+此版本使用本地临时签名，未经 Apple 公证。macOS 可能会拦截首次打开。请先确认来源和文件校验值，再阅读 [Apple 关于未知开发者应用的说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac)。若不确定来源，请勿放行。也可以自行检查和编译源码。
+
+## 从源码构建
 
 需要 Apple 芯片 Mac、macOS 15 或更高版本，以及支持 Swift 6 的 Xcode 命令行工具。可用 `xcode-select --install` 安装命令行工具。
 
